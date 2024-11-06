@@ -9,3 +9,11 @@ dotnet ef migrations add InitialCreate --context FitSyncDbContext --project FitS
 ```
 
 
+Running the Application
+
+at **FitSync.Infrastructure** folder run 
+
+```bash 
+docker compose up -d
+```
+The containers will start, and you can run the project by selecting the FitSync.API and click run.
